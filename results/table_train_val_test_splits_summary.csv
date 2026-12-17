@@ -1,0 +1,3 @@
+﻿Bộ dữ liệu quốc tế,Số lớp nhãn thật,Tổng số mẫu gốc,Tập Train (K trạm),Tập Root D_0 (Server),Tập Validation (Chọn Model),Tập Test (Độc lập)
+"JamRF Wireless Spectral Scan (Sani et al., 2025)","4 lớp (0: Clean Floor, 1: Mid Interf, 2: High Interf, 3: RF Jamming)",2973,1834,160,350,629
+"ElectroSense CyberSpec 9-Sensor SSDF (Sánchez et al., 2023)","5 lớp (0: Normal, 1: Spoof, 2: Mimic, 3: Confusion, 4: Noise/Repeat)",20700,14490,250,2855,3105
